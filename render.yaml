@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: schoolsphere
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET
+        generateValue: true
