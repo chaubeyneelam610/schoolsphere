@@ -1,0 +1,7 @@
+.venv
+__pycache__
+.pytest_cache
+*.py[cod]
+school.db
+*.sqlite3
+.git

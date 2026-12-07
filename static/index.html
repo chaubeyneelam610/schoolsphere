@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <title>SchoolSphere | School Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <section id="loginScreen" class="login-screen">
+    <div class="login-art">
+      <div class="brand"><span class="brand-mark">SS</span><span>SchoolSphere</span></div>
+      <div class="art-copy"><div class="eyebrow">A place to grow</div><h1>Learning is a<br><em>team effort.</em></h1><p>One welcoming space for students, families, teachers, and the people who make it all happen.</p></div>
+      <div class="art-bottom"><span>Curiosity today. Confidence tomorrow.</span><span>EST. 1987 · NORTHWOOD</span></div>
+      <div class="sun"></div><div class="art-leaf leaf-one"></div><div class="art-leaf leaf-two"></div>
+    </div>
+    <div class="login-panel"><div class="mobile-brand brand"><span class="brand-mark">SS</span><span>SchoolSphere</span></div><div class="login-box"><div class="eyebrow">WELCOME BACK</div><h2>Sign in to SchoolSphere</h2><p class="muted">Your school day, all in one place.</p>
+      <form id="loginForm"><label for="username">Username</label><input id="username" name="username" autocomplete="username" placeholder="e.g. student" required><label for="password">Password</label><div class="password-wrap"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button type="button" class="show-password" aria-label="Show password">Show</button></div><button class="button primary login-button" type="submit">Sign in <span>→</span></button><div id="loginError" class="error-message" role="alert"></div></form>
+      <div class="demo-box"><div class="demo-heading"><span>✨</span><b>Explore the demo</b><span class="muted">Password: demo123</span></div><div class="demo-logins"><button data-user="admin">Admin</button><button data-user="teacher">Teacher</button><button data-user="student">Student</button><button data-user="parent">Parent</button></div></div>
+    </div><div class="login-foot">© 2026 SchoolSphere <span>·</span> Need help? Contact the school office</div></div>
+  </section>
+  <section id="appScreen" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar"><a class="brand sidebar-brand" href="#"><span class="brand-mark">SS</span><span>SchoolSphere</span></a><div class="school-label">SCHOOL PORTAL</div><nav id="navigation" aria-label="Main navigation"></nav><div class="sidebar-bottom"><div class="support-card"><span class="support-icon">☀</span><div><b>Make it a good day</b><small>Every day is a fresh start.</small></div></div><button class="profile" id="profileButton"><span class="avatar" id="userInitials">SS</span><span class="profile-info"><b id="userName">User</b><small id="userRole">Role</small></span><span class="profile-menu">···</span></button></div></aside>
+    <main class="main-content"><header class="topbar"><button id="mobileMenu" class="icon-button menu-button" aria-label="Open navigation">☰</button><div class="breadcrumb"><span>School Portal</span><span class="crumb-divider">/</span><b id="pageName">Overview</b></div><div class="topbar-right"><span class="today" id="todayLabel"></span><button id="headerProfile" class="avatar small-avatar" aria-label="Account">SS</button></div></header><section class="page-wrap"><div id="pageContent" aria-live="polite"></div></section></main>
+  </section>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
